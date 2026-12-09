@@ -1,0 +1,13 @@
+{
+  "nodes": [
+    {"id": 10, "instance": "fixture_input", "type": "R1-R6", "superclass": "ol_sensory", "side": "L"},
+    {"id": 20, "instance": "fixture_relay", "type": "L1", "superclass": "ol_intrinsic", "side": "L"},
+    {"id": 30, "instance": "fixture_projection", "type": "LC4", "superclass": "visual_projection", "side": "L"},
+    {"id": 40, "instance": "fixture_motor", "type": "TTMn", "superclass": "vnc_motor", "side": "L"}
+  ],
+  "edges": [
+    {"source": 10, "target": 20, "weight": 0.5, "sensory": "visual", "motor_domains": ["fl"]},
+    {"source": 20, "target": 30, "weight": 0.25, "sensory": "visual", "motor_domains": ["fl"]},
+    {"source": 30, "target": 40, "weight": 0.125, "sensory": "visual", "motor_domains": ["fl", "wm"]}
+  ]
+}

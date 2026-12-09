@@ -1,0 +1,171 @@
+#include <metal_stdlib>
+using namespace metal;
+
+struct LIFParameters {
+    float dt;
+    float resting;
+    float reset;
+    float threshold;
+    float tau;
+    float synapseCurrentPerCount;
+    uint refractorySteps;
+    uint synapsesEnabled;
+    float excitatoryReversal;
+    float inhibitoryReversal;
+    uint conductanceReversalEnabled;
+    uint splitConductanceEnabled;
+    float synapseWeightCap;
+    float gradedReleaseGain;
+};
+
+kernel void clearFloat(device float *values [[buffer(0)]],
+                       uint id [[thread_position_in_grid]]) {
+    values[id] = 0.0f;
+}
+
+kernel void scaleCopyFloat(device const float *src [[buffer(0)]],
+                           device float *dst [[buffer(1)]],
+                           constant float &scale [[buffer(2)]],
+                           uint id [[thread_position_in_grid]]) {
+    dst[id] = src[id] * scale;
+}
+
+kernel void scaleCopyFloatIndexed(device const float *src [[buffer(0)]],
+                           device float *dst [[buffer(1)]],
+                           device const float *scale [[buffer(2)]],
+                           uint id [[thread_position_in_grid]]) {
+    dst[id] = src[id] * scale[id];
+}
+
+kernel void lifIntegrate(device float *membrane [[buffer(0)]],
+                         device uint *refractory [[buffer(1)]],
+                         device uint *spikes [[buffer(2)]],
+                         device const float *current [[buffer(3)]],
+                         device const float *injection [[buffer(4)]],
+                         device const uint *active [[buffer(5)]],
+                         constant LIFParameters &p [[buffer(6)]],
+                         device const float *inhibitoryCurrent [[buffer(7)]],
+                         device const uint *graded [[buffer(8)]],
+                         uint id [[thread_position_in_grid]]) {
+    if (active[id] == 0) {
+        membrane[id] = p.reset;
+        refractory[id] = 0;
+        spikes[id] = 0;
+        return;
+    }
+    if (refractory[id] > 0) {
+        refractory[id] -= 1;
+        membrane[id] = p.reset;
+        spikes[id] = 0;
+        return;
+    }
+    float stored = p.synapsesEnabled != 0 ? current[id] : 0.0f;
+    float stored_inh = 0.0f;
+    if (p.synapsesEnabled != 0 && p.splitConductanceEnabled != 0) {
+        stored_inh = inhibitoryCurrent[id];
+    }
+    float voltage = membrane[id];
+    if (p.splitConductanceEnabled != 0 &&
+        p.conductanceReversalEnabled != 0 &&
+        (stored != 0.0f || stored_inh != 0.0f)) {
+        float g_exc = max(stored, 0.0f) / max(p.excitatoryReversal - p.resting, 1e-6f);
+        float g_inh = max(stored_inh, 0.0f) / max(p.resting - p.inhibitoryReversal, 1e-6f);
+        float decay = 1.0f / p.tau + g_exc + g_inh;
+        float drive = p.resting / p.tau
+            + g_exc * p.excitatoryReversal
+            + g_inh * p.inhibitoryReversal
+            + injection[id];
+        voltage = (voltage + p.dt * drive) / (1.0f + p.dt * decay);
+    } else if (p.conductanceReversalEnabled != 0 && stored != 0.0f) {
+        float g_exc = 0.0f;
+        float g_inh = 0.0f;
+        if (stored > 0.0f) {
+            g_exc = stored / max(p.excitatoryReversal - p.resting, 1e-6f);
+        } else {
+            g_inh = (-stored) / max(p.resting - p.inhibitoryReversal, 1e-6f);
+        }
+        float decay = 1.0f / p.tau + g_exc + g_inh;
+        float drive = p.resting / p.tau
+            + g_exc * p.excitatoryReversal
+            + g_inh * p.inhibitoryReversal
+            + injection[id];
+        voltage = (voltage + p.dt * drive) / (1.0f + p.dt * decay);
+    } else {
+        float stored_net = p.splitConductanceEnabled != 0 ? stored - stored_inh : stored;
+        voltage += p.dt * ((p.resting - voltage) / p.tau + injection[id] + stored_net);
+    }
+    membrane[id] = voltage;
+    if (graded[id] != 0) {
+        spikes[id] = 0;
+    } else if (membrane[id] >= p.threshold) {
+        membrane[id] = p.reset;
+        refractory[id] = p.refractorySteps;
+        spikes[id] = 1;
+    } else {
+        spikes[id] = 0;
+    }
+}
+
+kernel void propagateSpikes(device const uint *spikes [[buffer(0)]],
+                            device const uint *active [[buffer(1)]],
+                            device const uint *indptr [[buffer(2)]],
+                            device const uint *indices [[buffer(3)]],
+                            device const float *weights [[buffer(4)]],
+                            device atomic_float *nextInput [[buffer(5)]],
+                            constant LIFParameters &p [[buffer(6)]],
+                            device const float *sourceSigns [[buffer(7)]],
+                            device atomic_float *nextInhibitory [[buffer(8)]],
+                            device const float *membrane [[buffer(9)]],
+                            device const uint *graded [[buffer(10)]],
+                            device const uint *delayClass [[buffer(11)]],
+                            device uint *spikeHistory [[buffer(12)]],
+                            constant uint &head [[buffer(13)]],
+                            constant uint &nodeCount [[buffer(14)]],
+                            uint source [[thread_position_in_grid]]) {
+    if (p.synapsesEnabled == 0 || active[source] == 0) return;
+    spikeHistory[head * nodeCount + source] = spikes[source];
+    // tapDepth 64 must match max_delay_taps on both engine classes.
+    uint d = delayClass[source];
+    bool fired;
+    if (d == 0u) {
+        fired = (spikes[source] != 0) || (graded[source] != 0);
+    } else {
+        uint slot = (head + 64u - d) % 64u;
+        fired = (spikeHistory[slot * nodeCount + source] != 0);
+    }
+    if (!fired) return;
+    float release = 1.0f;
+    if (graded[source] != 0) {
+        float span = p.threshold - p.resting;
+        float ratio = span > 0.0f ? (membrane[source] - p.resting) / span : 0.0f;
+        release = p.gradedReleaseGain * clamp(ratio, 0.0f, 1.0f);
+        if (release <= 0.0f) return;
+    }
+    // NOTE: do not gate delayed taps on current spikes[source].
+    // fired already encodes tap-0 current spike vs tap>0 history spike.
+    for (uint edge = indptr[source]; edge < indptr[source + 1]; ++edge) {
+        float weight = weights[edge];
+        float effective_weight = p.synapseWeightCap > 0.0f
+            ? min(weight, p.synapseWeightCap)
+            : weight;
+        float contribution = release * effective_weight * p.synapseCurrentPerCount;
+        if (p.splitConductanceEnabled != 0) {
+            if (sourceSigns[source] > 0.0f) {
+                atomic_fetch_add_explicit(
+                    &nextInput[indices[edge]],
+                    contribution,
+                    memory_order_relaxed);
+            } else {
+                atomic_fetch_add_explicit(
+                    &nextInhibitory[indices[edge]],
+                    contribution,
+                    memory_order_relaxed);
+            }
+        } else {
+            atomic_fetch_add_explicit(
+                &nextInput[indices[edge]],
+                contribution * sourceSigns[source],
+                memory_order_relaxed);
+        }
+    }
+}

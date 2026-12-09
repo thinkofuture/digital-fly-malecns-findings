@@ -1,0 +1,43 @@
+{
+  "schema_version": "digital-fly.runtime.v1",
+  "byte_order": "little-endian",
+  "node_file": {
+    "path": "nodes.jsonl",
+    "encoding": "UTF-8",
+    "record": {
+      "id": "uint64",
+      "instance": "string|null",
+      "type": "string|null",
+      "superclass": "string",
+      "side": "string|null",
+      "nt": {
+        "consensus_nt": "string|null",
+        "predicted_nt": "string|null",
+        "predicted_nt_confidence": "float64|null"
+      }
+    },
+    "sort": "id ascending"
+  },
+  "edge_file": {
+    "path": "edges.jsonl",
+    "encoding": "UTF-8",
+    "record": {
+      "source": "uint64",
+      "target": "uint64",
+      "weight": "float64",
+      "sensory": "string|null",
+      "motor_domains": "string[]"
+    },
+    "sort": "source, target ascending"
+  },
+  "csr": {
+    "indptr": "csr.indptr.i64le",
+    "indices": "csr.indices.i64le",
+    "weights": "csr.weights.f64le",
+    "index_space": "nodes.jsonl zero-based row order",
+    "shape": "node_count x node_count"
+  },
+  "provenance": {
+    "required": ["input_manifest_sha256", "input_file_sha256", "etl_version"]
+  }
+}

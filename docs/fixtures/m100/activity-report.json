@@ -1,0 +1,168 @@
+{
+  "audit_note" : "M100 proprio-cell readout on M87 wall run + free control (lateralized touch, proprio on). steps=1024 wall_reached=true JO_L=0\/0 JO_R=0\/0 SNch10_L=0\/0 SNch10_R=0\/0 DNp73_L=0\/17 DNp73_R=1\/6 DN1a_L=48\/193 DN1a_R=101\/289 fire=false gain=false gated=true dn1a_gap=0.08934295",
+  "cells" : {
+    "DN1a_L" : {
+      "contact_spikes" : 48,
+      "contact_steps" : 384,
+      "free_spikes" : 193,
+      "free_steps" : 1664,
+      "index" : 2779,
+      "label" : "DN1a_L",
+      "vm_mean_contact" : -61.13706
+    },
+    "DN1a_R" : {
+      "contact_spikes" : 101,
+      "contact_steps" : 384,
+      "free_spikes" : 289,
+      "free_steps" : 1664,
+      "index" : 4287,
+      "label" : "DN1a_R",
+      "vm_mean_contact" : -63.297512
+    },
+    "DNp73_L" : {
+      "contact_spikes" : 0,
+      "contact_steps" : 384,
+      "free_spikes" : 17,
+      "free_steps" : 1664,
+      "index" : 410,
+      "label" : "DNp73_L",
+      "vm_mean_contact" : -72.49992
+    },
+    "DNp73_R" : {
+      "contact_spikes" : 1,
+      "contact_steps" : 384,
+      "free_spikes" : 6,
+      "free_steps" : 1664,
+      "index" : 327,
+      "label" : "DNp73_R",
+      "vm_mean_contact" : -73.085365
+    },
+    "JO_L" : {
+      "contact_spikes" : 0,
+      "contact_steps" : 384,
+      "free_spikes" : 0,
+      "free_steps" : 1664,
+      "index" : 21508,
+      "label" : "JO_L",
+      "vm_mean_contact" : -76.52207
+    },
+    "JO_R" : {
+      "contact_spikes" : 0,
+      "contact_steps" : 384,
+      "free_spikes" : 0,
+      "free_steps" : 1664,
+      "index" : 94083,
+      "label" : "JO_R",
+      "vm_mean_contact" : -74.50063
+    },
+    "SNch10_L" : {
+      "contact_spikes" : 0,
+      "contact_steps" : 384,
+      "free_spikes" : 0,
+      "free_steps" : 1664,
+      "index" : 153617,
+      "label" : "SNch10_L",
+      "vm_mean_contact" : -70.96467
+    },
+    "SNch10_R" : {
+      "contact_spikes" : 0,
+      "contact_steps" : 384,
+      "free_spikes" : 0,
+      "free_steps" : 1664,
+      "index" : 155798,
+      "label" : "SNch10_R",
+      "vm_mean_contact" : -70.0378
+    }
+  },
+  "dn1a_contact_gap_rate" : 0.08934295,
+  "dnp73_contact_spikes" : 1,
+  "downstream_gated" : true,
+  "expand_m10_still_human" : true,
+  "force_hike_still_human" : true,
+  "human_stop_expand_m10" : true,
+  "human_stop_live_legs" : true,
+  "human_stop_live_proprio" : true,
+  "human_stop_live_touch" : true,
+  "human_stop_wire_legs" : true,
+  "lattice_checksum" : "8fec4bfd8927bc0470a8c28855fbd45e158462f802604f587727988c9d05cdfa",
+  "live_anatomy_unchanged" : true,
+  "live_motion_off" : true,
+  "live_motor_force_gain" : 10,
+  "live_plant_unchanged" : true,
+  "live_proprio_unchanged" : true,
+  "live_synaptic_tau_unchanged" : true,
+  "live_touch_unchanged" : true,
+  "needs_gain" : false,
+  "note" : "M100 reads the four proprio cells themselves on a wall run: silent cells under 1000+ contact current mean the sensory drive is below threshold (gain verdict); firing cells with a silent DNp73 mean downstream inhibition gates the bundle (gating verdict). Either direction PASSes as measurement. Live untouched (proprio stays on). tracks_world_flow=false. human_stop_live_proprio=true — no gain or disinhibition into live. Snapshot digital-fly.m86.*.",
+  "probe_motion_enabled" : false,
+  "probe_proprioception_enabled" : true,
+  "probe_world_sampling_enabled" : true,
+  "proprio_cells_fire" : false,
+  "runs" : {
+    "free_run" : {
+      "contact_steps" : 0,
+      "end_position" : {
+        "x" : 0.4905833,
+        "y" : -0.0026276507
+      },
+      "end_wall_touch" : false,
+      "free_steps" : 1024,
+      "initial_position" : {
+        "x" : 0,
+        "y" : 0
+      },
+      "initial_yaw" : 0,
+      "motor_spike_total" : 637,
+      "name" : "free_run",
+      "net_yaw" : -0.01705648,
+      "path_length" : 0.49059442,
+      "steps" : 1024,
+      "wall_fractions" : [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "wall_run" : {
+      "contact_steps" : 384,
+      "end_position" : {
+        "x" : 0.0009810867,
+        "y" : 0.98613805
+      },
+      "end_wall_touch" : true,
+      "free_steps" : 640,
+      "initial_position" : {
+        "x" : 0,
+        "y" : 0.5
+      },
+      "initial_yaw" : 1.5707963,
+      "motor_spike_total" : 627,
+      "name" : "wall_run",
+      "net_yaw" : -0.009088039,
+      "path_length" : 0.5112324,
+      "steps" : 1024,
+      "wall_fractions" : [
+        0,
+        0,
+        0,
+        0,
+        0.03125,
+        0.765625,
+        1,
+        1
+      ]
+    }
+  },
+  "runtime_manifest_checksum" : "992315e7dccd38fb276f588f1ab23168d063fab62f71a3b760db04457cf55413",
+  "schema" : "digital-fly.m100.activity.v1",
+  "steps" : 1024,
+  "touch_lateralized_probe_only" : true,
+  "tracks_world_flow" : false,
+  "wall_reached" : true,
+  "window_steps" : 128
+}

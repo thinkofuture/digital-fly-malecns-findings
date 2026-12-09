@@ -1,0 +1,8 @@
+.DS_Store
+.build/
+.venv/
+DigitalFly.xcodeproj/
+data/
+ETL/__pycache__/
+**/__pycache__/
+*.pyc

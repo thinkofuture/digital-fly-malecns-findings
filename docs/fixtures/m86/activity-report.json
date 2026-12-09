@@ -1,0 +1,79 @@
+{
+  "audit_note" : "M86 live-defaults wander (full live path: M10 plant + legs + D1 motion off). steps=512 on path=0.33773378 yaw=-0.004657498 turn=-40 L\/R=61\/101 m10=268; off path=0.017405683 yaw=8.926535e-05; walks=true follows=true matters=true snapshot_ok=true checksum_ok=true",
+  "expand_m10_still_human" : true,
+  "force_hike_still_human" : true,
+  "human_stop_expand_m10" : true,
+  "human_stop_leg_gain" : true,
+  "human_stop_wire_more" : true,
+  "lattice_checksum" : "8fec4bfd8927bc0470a8c28855fbd45e158462f802604f587727988c9d05cdfa",
+  "leg_drive_gain" : 10,
+  "leg_forward_damping" : 2,
+  "leg_lateral_damping" : 8,
+  "leg_left_index" : 2779,
+  "leg_pair_name" : "DN1a",
+  "leg_right_index" : 4287,
+  "leg_turn_gain" : 0.5,
+  "leg_wired_live" : true,
+  "legs_matter_live" : true,
+  "live_anatomy_unchanged" : true,
+  "live_motion_off" : true,
+  "live_motor_force_gain" : 10,
+  "live_synaptic_tau_unchanged" : true,
+  "note" : "M86 wires the DN1a leg pair into the live organism: per-step leg spikes add differential plane\/yaw force beside the frozen M10 escape plant, with anisotropic leg damping; M10 readout stays six cells. Rightward bias (M85: anatomical) and wall-stick (M84: no touch reflex) ship as documented traits, not bugs to compensate. tracks_world_flow=false. human_stop_leg_gain=true — no leg gain change without human decision. Snapshot digital-fly.m86.* (old m80 envelopes fail closed).",
+  "probe_motion_enabled" : false,
+  "probe_world_sampling_enabled" : true,
+  "restored_parameter_checksum_match" : true,
+  "runs" : {
+    "legs_off" : {
+      "drive_proxy_total" : 196,
+      "end_position" : {
+        "x" : 0.017404666,
+        "y" : 7.917072e-07
+      },
+      "left_spikes" : 95,
+      "leg_enabled" : false,
+      "m10_spike_total" : 251,
+      "mean_speed" : 0.033995472,
+      "name" : "legs_off",
+      "net_yaw" : 8.926535e-05,
+      "path_length" : 0.017405683,
+      "right_spikes" : 101,
+      "start_position" : {
+        "x" : 0,
+        "y" : 0
+      },
+      "steps" : 512,
+      "turn_proxy_total" : -6
+    },
+    "legs_on" : {
+      "drive_proxy_total" : 162,
+      "end_position" : {
+        "x" : 0.33773378,
+        "y" : -0.00034550845
+      },
+      "left_spikes" : 61,
+      "leg_enabled" : true,
+      "m10_spike_total" : 268,
+      "mean_speed" : 0.65963626,
+      "name" : "legs_on",
+      "net_yaw" : -0.004657498,
+      "path_length" : 0.33773378,
+      "right_spikes" : 101,
+      "start_position" : {
+        "x" : 0,
+        "y" : 0
+      },
+      "steps" : 512,
+      "turn_proxy_total" : -40
+    }
+  },
+  "runtime_manifest_checksum" : "992315e7dccd38fb276f588f1ab23168d063fab62f71a3b760db04457cf55413",
+  "schema" : "digital-fly.m86.activity.v1",
+  "snapshot_roundtrip_ok" : true,
+  "steps" : 512,
+  "tracks_world_flow" : false,
+  "turn_follows_legs_live" : true,
+  "turn_margin" : 0.0005,
+  "walk_path_threshold" : 0.001,
+  "walks_live" : true
+}

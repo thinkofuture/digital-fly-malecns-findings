@@ -1,0 +1,360 @@
+{
+  "aftershock_not_walking" : true,
+  "audit_note" : "M88 graded lamina (R\/L1\/L2 non-spiking, release_gain=1.0) on M76 walls + speed ladder. graded_cells=4837 front_end_silent=true static motors=137 L1=0; slow t4pos=363 t4neg=347 opp=true; med opp=true; fast t4pos=740 t4neg=327 opp=false; t4_any=true hs_any=false max_hs_gap=1.8250275 yaw_not_locomotion=true tracks_world_flow=false",
+  "behind_stimulus_y" : -0.35,
+  "conditions" : {
+    "fast_neg" : {
+      "b1_left_spike_total" : 1,
+      "b1_right_spike_total" : 8,
+      "cns_driven_pose" : true,
+      "final_visual_yaw_offset" : -1.279999,
+      "graded_cell_count" : 4837,
+      "graded_spike_total" : 0,
+      "hs_spike_total" : 8,
+      "hse_left_spike_total" : 1,
+      "hse_left_vm" : {
+        "max" : -58.92904,
+        "mean" : -72.67877,
+        "min" : -79.65514
+      },
+      "hse_right_spike_total" : 1,
+      "hse_right_vm" : {
+        "max" : -59.089237,
+        "mean" : -77.215645,
+        "min" : -79.8105
+      },
+      "l1_spike_total" : 0,
+      "motor_spike_total" : 153,
+      "name" : "fast_neg",
+      "pose_delta" : {
+        "height" : -0.05047293,
+        "x" : -0.019559097,
+        "y" : 1.7361548e-07,
+        "yaw" : -0.00029041438
+      },
+      "steps" : 256,
+      "synaptic_tau" : 0,
+      "t4t5_spike_totals" : {
+        "T4a" : 67,
+        "T4b" : 69,
+        "T4c" : 110,
+        "T4d" : 81,
+        "T5a" : 133,
+        "T5b" : 88,
+        "T5c" : 165,
+        "T5d" : 125
+      },
+      "yaw_delta_per_step" : -0.004999996
+    },
+    "fast_pos" : {
+      "b1_left_spike_total" : 3,
+      "b1_right_spike_total" : 5,
+      "cns_driven_pose" : true,
+      "final_visual_yaw_offset" : 1.279999,
+      "graded_cell_count" : 4837,
+      "graded_spike_total" : 0,
+      "hs_spike_total" : 18,
+      "hse_left_spike_total" : 6,
+      "hse_left_vm" : {
+        "max" : -50.231125,
+        "mean" : -70.853745,
+        "min" : -79.04136
+      },
+      "hse_right_spike_total" : 2,
+      "hse_right_vm" : {
+        "max" : -60.78814,
+        "mean" : -76.91604,
+        "min" : -79.86672
+      },
+      "l1_spike_total" : 0,
+      "motor_spike_total" : 135,
+      "name" : "fast_pos",
+      "pose_delta" : {
+        "height" : -0.050343774,
+        "x" : -0.0032621368,
+        "y" : 4.4123894e-08,
+        "yaw" : -5.8553884e-05
+      },
+      "steps" : 256,
+      "synaptic_tau" : 0,
+      "t4t5_spike_totals" : {
+        "T4a" : 161,
+        "T4b" : 185,
+        "T4c" : 221,
+        "T4d" : 173,
+        "T5a" : 142,
+        "T5b" : 89,
+        "T5c" : 178,
+        "T5d" : 129
+      },
+      "yaw_delta_per_step" : 0.004999996
+    },
+    "med_neg" : {
+      "b1_left_spike_total" : 1,
+      "b1_right_spike_total" : 4,
+      "cns_driven_pose" : true,
+      "final_visual_yaw_offset" : -0.5120005,
+      "graded_cell_count" : 4837,
+      "graded_spike_total" : 0,
+      "hs_spike_total" : 10,
+      "hse_left_spike_total" : 2,
+      "hse_left_vm" : {
+        "max" : -55.613842,
+        "mean" : -72.70695,
+        "min" : -79.286476
+      },
+      "hse_right_spike_total" : 2,
+      "hse_right_vm" : {
+        "max" : -61.337933,
+        "mean" : -77.16323,
+        "min" : -79.797806
+      },
+      "l1_spike_total" : 0,
+      "motor_spike_total" : 120,
+      "name" : "med_neg",
+      "pose_delta" : {
+        "height" : -0.05081092,
+        "x" : -0.003144114,
+        "y" : 1.16322724e-07,
+        "yaw" : -0.00023794202
+      },
+      "steps" : 256,
+      "synaptic_tau" : 0,
+      "t4t5_spike_totals" : {
+        "T4a" : 119,
+        "T4b" : 112,
+        "T4c" : 154,
+        "T4d" : 125,
+        "T5a" : 132,
+        "T5b" : 88,
+        "T5c" : 163,
+        "T5d" : 118
+      },
+      "yaw_delta_per_step" : -0.002000002
+    },
+    "med_pos" : {
+      "b1_left_spike_total" : 5,
+      "b1_right_spike_total" : 6,
+      "cns_driven_pose" : true,
+      "final_visual_yaw_offset" : 0.5120005,
+      "graded_cell_count" : 4837,
+      "graded_spike_total" : 0,
+      "hs_spike_total" : 14,
+      "hse_left_spike_total" : 3,
+      "hse_left_vm" : {
+        "max" : -52.36896,
+        "mean" : -72.348564,
+        "min" : -79.34381
+      },
+      "hse_right_spike_total" : 3,
+      "hse_right_vm" : {
+        "max" : -60.549778,
+        "mean" : -76.867134,
+        "min" : -79.91127
+      },
+      "l1_spike_total" : 0,
+      "motor_spike_total" : 150,
+      "name" : "med_pos",
+      "pose_delta" : {
+        "height" : -0.050363194,
+        "x" : 0.0037309474,
+        "y" : 3.402908e-08,
+        "yaw" : -7.915057e-06
+      },
+      "steps" : 256,
+      "synaptic_tau" : 0,
+      "t4t5_spike_totals" : {
+        "T4a" : 124,
+        "T4b" : 97,
+        "T4c" : 156,
+        "T4d" : 138,
+        "T5a" : 144,
+        "T5b" : 95,
+        "T5c" : 179,
+        "T5d" : 135
+      },
+      "yaw_delta_per_step" : 0.002000002
+    },
+    "slow_neg" : {
+      "b1_left_spike_total" : 5,
+      "b1_right_spike_total" : 8,
+      "cns_driven_pose" : true,
+      "final_visual_yaw_offset" : -0.12800013,
+      "graded_cell_count" : 4837,
+      "graded_spike_total" : 0,
+      "hs_spike_total" : 8,
+      "hse_left_spike_total" : 2,
+      "hse_left_vm" : {
+        "max" : -54.113262,
+        "mean" : -72.06193,
+        "min" : -79.40997
+      },
+      "hse_right_spike_total" : 1,
+      "hse_right_vm" : {
+        "max" : -55.26482,
+        "mean" : -77.194374,
+        "min" : -79.87781
+      },
+      "l1_spike_total" : 0,
+      "motor_spike_total" : 150,
+      "name" : "slow_neg",
+      "pose_delta" : {
+        "height" : -0.049574576,
+        "x" : 0.0012232022,
+        "y" : 4.88691e-08,
+        "yaw" : 1.4044326e-05
+      },
+      "steps" : 256,
+      "synaptic_tau" : 0,
+      "t4t5_spike_totals" : {
+        "T4a" : 75,
+        "T4b" : 70,
+        "T4c" : 114,
+        "T4d" : 88,
+        "T5a" : 127,
+        "T5b" : 88,
+        "T5c" : 160,
+        "T5d" : 117
+      },
+      "yaw_delta_per_step" : -0.0005000005
+    },
+    "slow_pos" : {
+      "b1_left_spike_total" : 4,
+      "b1_right_spike_total" : 5,
+      "cns_driven_pose" : true,
+      "final_visual_yaw_offset" : 0.12800013,
+      "graded_cell_count" : 4837,
+      "graded_spike_total" : 0,
+      "hs_spike_total" : 10,
+      "hse_left_spike_total" : 1,
+      "hse_left_vm" : {
+        "max" : -52.49816,
+        "mean" : -72.9817,
+        "min" : -79.53748
+      },
+      "hse_right_spike_total" : 1,
+      "hse_right_vm" : {
+        "max" : -59.56361,
+        "mean" : -77.20899,
+        "min" : -79.8121
+      },
+      "l1_spike_total" : 0,
+      "motor_spike_total" : 139,
+      "name" : "slow_pos",
+      "pose_delta" : {
+        "height" : -0.05095932,
+        "x" : -0.0021480764,
+        "y" : 2.4055415e-08,
+        "yaw" : 5.3085947e-05
+      },
+      "steps" : 256,
+      "synaptic_tau" : 0,
+      "t4t5_spike_totals" : {
+        "T4a" : 84,
+        "T4b" : 74,
+        "T4c" : 112,
+        "T4d" : 93,
+        "T5a" : 145,
+        "T5b" : 96,
+        "T5c" : 179,
+        "T5d" : 135
+      },
+      "yaw_delta_per_step" : 0.0005000005
+    },
+    "static" : {
+      "b1_left_spike_total" : 3,
+      "b1_right_spike_total" : 3,
+      "cns_driven_pose" : true,
+      "final_visual_yaw_offset" : 0,
+      "graded_cell_count" : 4837,
+      "graded_spike_total" : 0,
+      "hs_spike_total" : 10,
+      "hse_left_spike_total" : 2,
+      "hse_left_vm" : {
+        "max" : -53.01182,
+        "mean" : -72.87229,
+        "min" : -79.0407
+      },
+      "hse_right_spike_total" : 2,
+      "hse_right_vm" : {
+        "max" : -62.925495,
+        "mean" : -76.97676,
+        "min" : -79.79393
+      },
+      "l1_spike_total" : 0,
+      "motor_spike_total" : 137,
+      "name" : "static",
+      "pose_delta" : {
+        "height" : -0.050716918,
+        "x" : 7.999701e-05,
+        "y" : 5.750085e-08,
+        "yaw" : 0.000116000774
+      },
+      "steps" : 256,
+      "synaptic_tau" : 0,
+      "t4t5_spike_totals" : {
+        "T4a" : 94,
+        "T4b" : 112,
+        "T4c" : 165,
+        "T4d" : 140,
+        "T5a" : 144,
+        "T5b" : 94,
+        "T5c" : 172,
+        "T5d" : 132
+      },
+      "yaw_delta_per_step" : 0
+    }
+  },
+  "expand_m10_still_human" : true,
+  "fast_delta_per_step" : 0.005,
+  "force_hike_still_human" : true,
+  "front_end_silent" : true,
+  "graded_cell_count" : 4837,
+  "graded_release_gain" : 1,
+  "graded_unlocks_hs_vm" : false,
+  "graded_unlocks_opponent" : true,
+  "hs_vm_follows_by_speed" : {
+    "fast" : false,
+    "med" : false,
+    "slow" : false
+  },
+  "hs_vm_follows_graded" : false,
+  "hse_vm_gap_threshold" : 0.5,
+  "human_stop_live_physiology" : true,
+  "lattice_checksum" : "8fec4bfd8927bc0470a8c28855fbd45e158462f802604f587727988c9d05cdfa",
+  "live_anatomy_unchanged" : true,
+  "live_graded_unchanged" : true,
+  "live_motion_off" : true,
+  "live_motion_scale" : 1000,
+  "live_motor_force_gain" : 10,
+  "live_motor_torque_gain" : 0.5,
+  "live_synapse_current_per_count" : 999.99994,
+  "live_synapse_weight_cap" : 15,
+  "live_synaptic_tau_unchanged" : true,
+  "locomotion_yaw_threshold" : 0.01,
+  "max_hs_vm_gap" : 1.8250275,
+  "med_delta_per_step" : 0.002,
+  "note" : "M88 asks whether a graded (non-spiking) R\/L1\/L2 front-end unlocks opponent EMD or HS encoding on the M76 checker slow\/med\/fast drum: motion off (D1), world_sampling on, stimulus parked, live tau=0, CPU\/Metal parity verified on fixtures. Seven conditions (static + 3 speeds × pos\/neg), 256 steps. Live cap=15, tau=0, 1 mV\/event, radius=0.04, force=10; live stays all-spiking. A flat-absent opponent under graded drive isolates the missing piece to differential delay (no delay lines exist anywhere in the engine). tracks_world_flow=false — graded probe judges temporal computation, not walking. human_stop_live_physiology=true — no graded write into live. Snapshot digital-fly.m86.* (no bump; probe-only graded like graph_override).",
+  "photoreceptor_current_scale" : 3390.6086,
+  "probe_motion_enabled" : false,
+  "probe_world_sampling_enabled" : true,
+  "runtime_manifest_checksum" : "992315e7dccd38fb276f588f1ab23168d063fab62f71a3b760db04457cf55413",
+  "schema" : "digital-fly.m88.activity.v1",
+  "slow_delta_per_step" : 0.0005,
+  "slow_flow_used" : true,
+  "steps" : 256,
+  "t4_opponent_by_speed" : {
+    "fast" : false,
+    "med" : true,
+    "slow" : true
+  },
+  "t4_opponent_graded" : true,
+  "tracks_world_flow" : false,
+  "yaw_not_locomotion" : true,
+  "zero_motor_pose_delta" : {
+    "height" : -0.03958693,
+    "x" : 0,
+    "y" : 0,
+    "yaw" : 0
+  }
+}

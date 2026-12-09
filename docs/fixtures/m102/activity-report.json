@@ -1,0 +1,800 @@
+{
+  "audit_note" : "M102 R-side disinhibition (closed loop, base leg plant, lateralized touch). steps=1024 cut_sources=30 cut_edges=30 jo_r intact\/cut=0\/11 unlocks=true; snch10_r intact\/cut=0\/10 unlocks=true; dnp73 intact\/cut=1\/5 answers=true; dn1a_turn intact\/cut=-53\/-6 moves=true; unstick=false pinned_yaw=0.001040101 free motors=637",
+  "cut_edges_removed" : 30,
+  "cut_is_probe_only" : true,
+  "cut_source_count" : 30,
+  "cut_sources" : [
+    {
+      "index" : 868,
+      "targets" : [
+        "JO_R"
+      ],
+      "type" : "SAD113"
+    },
+    {
+      "index" : 886,
+      "targets" : [
+        "SNch10_R"
+      ],
+      "type" : "DNg98"
+    },
+    {
+      "index" : 1085,
+      "targets" : [
+        "JO_R"
+      ],
+      "type" : "SAD113"
+    },
+    {
+      "index" : 5875,
+      "targets" : [
+        "JO_R"
+      ],
+      "type" : "AMMC015"
+    },
+    {
+      "index" : 8932,
+      "targets" : [
+        "JO_R"
+      ],
+      "type" : "CB0986"
+    },
+    {
+      "index" : 10194,
+      "targets" : [
+        "JO_R"
+      ],
+      "type" : "AMMC026"
+    },
+    {
+      "index" : 11068,
+      "targets" : [
+        "JO_R"
+      ],
+      "type" : "AMMC026"
+    },
+    {
+      "index" : 14163,
+      "targets" : [
+        "JO_R"
+      ],
+      "type" : "AMMC026"
+    },
+    {
+      "index" : 14459,
+      "targets" : [
+        "JO_R"
+      ],
+      "type" : "IPS001"
+    },
+    {
+      "index" : 16525,
+      "targets" : [
+        "JO_R"
+      ],
+      "type" : "SAD030"
+    },
+    {
+      "index" : 17185,
+      "targets" : [
+        "JO_R"
+      ],
+      "type" : "IPS001"
+    },
+    {
+      "index" : 20166,
+      "targets" : [
+        "JO_R"
+      ],
+      "type" : "CB0986"
+    },
+    {
+      "index" : 20562,
+      "targets" : [
+        "JO_R"
+      ],
+      "type" : "SAD030"
+    },
+    {
+      "index" : 21373,
+      "targets" : [
+        "JO_R"
+      ],
+      "type" : "IPS001"
+    },
+    {
+      "index" : 23937,
+      "targets" : [
+        "JO_R"
+      ],
+      "type" : "CB0986"
+    },
+    {
+      "index" : 63503,
+      "targets" : [
+        "JO_R"
+      ],
+      "type" : "CB2228"
+    },
+    {
+      "index" : 126944,
+      "targets" : [
+        "SNch10_R"
+      ],
+      "type" : "AN05B017"
+    },
+    {
+      "index" : 127559,
+      "targets" : [
+        "JO_R"
+      ],
+      "type" : "AMMC027"
+    },
+    {
+      "index" : 127587,
+      "targets" : [
+        "SNch10_R"
+      ],
+      "type" : "AN05B027"
+    },
+    {
+      "index" : 128637,
+      "targets" : [
+        "JO_R"
+      ],
+      "type" : "WED204"
+    },
+    {
+      "index" : 132020,
+      "targets" : [
+        "JO_R"
+      ],
+      "type" : "WED204"
+    },
+    {
+      "index" : 134251,
+      "targets" : [
+        "JO_R"
+      ],
+      "type" : "AMMC027"
+    },
+    {
+      "index" : 134689,
+      "targets" : [
+        "JO_R"
+      ],
+      "type" : "SAD114"
+    },
+    {
+      "index" : 135225,
+      "targets" : [
+        "JO_R"
+      ],
+      "type" : "AMMC026"
+    },
+    {
+      "index" : 135521,
+      "targets" : [
+        "JO_R"
+      ],
+      "type" : "AMMC026"
+    },
+    {
+      "index" : 137539,
+      "targets" : [
+        "JO_R"
+      ],
+      "type" : "CB0986"
+    },
+    {
+      "index" : 146523,
+      "targets" : [
+        "SNch10_R"
+      ],
+      "type" : "IN13B022"
+    },
+    {
+      "index" : 147752,
+      "targets" : [
+        "SNch10_R"
+      ],
+      "type" : "IN13B027"
+    },
+    {
+      "index" : 148116,
+      "targets" : [
+        "SNch10_R"
+      ],
+      "type" : "IN13B027"
+    },
+    {
+      "index" : 160967,
+      "targets" : [
+        "SNch10_R"
+      ],
+      "type" : "IN12B011"
+    }
+  ],
+  "cut_unlocks_jo_r" : true,
+  "cut_unlocks_snch10_r" : true,
+  "dn1a_gap_moves" : true,
+  "dnp73_answers" : true,
+  "dnp73_cut_contact" : 5,
+  "dnp73_intact_contact" : 1,
+  "expand_m10_still_human" : true,
+  "force_hike_still_human" : true,
+  "human_stop_expand_m10" : true,
+  "human_stop_live_disinhibition" : true,
+  "human_stop_live_legs" : true,
+  "human_stop_wire_legs" : true,
+  "jo_r_cut_contact" : 11,
+  "jo_r_intact_contact" : 0,
+  "jo_right_index" : 94083,
+  "lattice_checksum" : "8fec4bfd8927bc0470a8c28855fbd45e158462f802604f587727988c9d05cdfa",
+  "live_anatomy_unchanged" : true,
+  "live_motion_off" : true,
+  "live_motor_force_gain" : 10,
+  "live_plant_unchanged" : true,
+  "live_synaptic_tau_unchanged" : true,
+  "note" : "M102 cuts every inhibitory edge onto JO_R + SNch10_R (M45 pattern, probe-only, sources keep all other outgoing) and asks whether the M100 silence lifts: unlocks = cut contact spikes exceed intact with > 0. dnp73_answers\/dn1a_gap_moves trace the wave downstream. Either direction PASSes as measurement. Live untouched. tracks_world_flow=false. human_stop_live_disinhibition=true — no inhibitory cut into live. Snapshot digital-fly.m86.*.",
+  "probe_motion_enabled" : false,
+  "probe_proprioception_enabled" : true,
+  "probe_world_sampling_enabled" : true,
+  "runs" : {
+    "free_intact" : {
+      "dnp73_spikes" : 10,
+      "end_position" : {
+        "x" : 0.4905833,
+        "y" : -0.0026276507
+      },
+      "end_wall_touch" : false,
+      "graph" : "intact",
+      "initial_position" : {
+        "x" : 0,
+        "y" : 0
+      },
+      "initial_yaw" : 0,
+      "jo_l_spikes" : 0,
+      "jo_r_spikes" : 0,
+      "left_spikes" : 44,
+      "m10_spike_total" : 637,
+      "name" : "free_intact",
+      "net_yaw" : -0.01705648,
+      "path_length" : 0.49059442,
+      "right_spikes" : 125,
+      "snch10_l_spikes" : 0,
+      "snch10_r_spikes" : 0,
+      "steps" : 1024,
+      "turn_proxy_total" : -81,
+      "window_steps" : 128,
+      "windows" : {
+        "w0" : {
+          "contact_fraction" : 0.9921875,
+          "contact_steps" : 127,
+          "dnp73_spikes" : 1,
+          "jo_l_spikes" : 0,
+          "jo_r_spikes" : 0,
+          "left_spikes" : 12,
+          "name" : "w0",
+          "net_yaw" : -0.00017478096,
+          "path_length" : 0.01517377,
+          "right_spikes" : 16,
+          "snch10_l_spikes" : 0,
+          "snch10_r_spikes" : 0,
+          "step_end" : 128,
+          "step_start" : 0,
+          "turn_proxy" : -4,
+          "wall_fraction" : 0,
+          "wall_steps" : 0
+        },
+        "w1" : {
+          "contact_fraction" : 1,
+          "contact_steps" : 128,
+          "dnp73_spikes" : 1,
+          "jo_l_spikes" : 0,
+          "jo_r_spikes" : 0,
+          "left_spikes" : 6,
+          "name" : "w1",
+          "net_yaw" : -0.000491135,
+          "path_length" : 0.04169851,
+          "right_spikes" : 16,
+          "snch10_l_spikes" : 0,
+          "snch10_r_spikes" : 0,
+          "step_end" : 256,
+          "step_start" : 128,
+          "turn_proxy" : -10,
+          "wall_fraction" : 0,
+          "wall_steps" : 0
+        },
+        "w2" : {
+          "contact_fraction" : 1,
+          "contact_steps" : 128,
+          "dnp73_spikes" : 1,
+          "jo_l_spikes" : 0,
+          "jo_r_spikes" : 0,
+          "left_spikes" : 2,
+          "name" : "w2",
+          "net_yaw" : -0.0012430036,
+          "path_length" : 0.051903296,
+          "right_spikes" : 14,
+          "snch10_l_spikes" : 0,
+          "snch10_r_spikes" : 0,
+          "step_end" : 384,
+          "step_start" : 256,
+          "turn_proxy" : -12,
+          "wall_fraction" : 0,
+          "wall_steps" : 0
+        },
+        "w3" : {
+          "contact_fraction" : 1,
+          "contact_steps" : 128,
+          "dnp73_spikes" : 1,
+          "jo_l_spikes" : 0,
+          "jo_r_spikes" : 0,
+          "left_spikes" : 3,
+          "name" : "w3",
+          "net_yaw" : -0.00197965,
+          "path_length" : 0.061854053,
+          "right_spikes" : 16,
+          "snch10_l_spikes" : 0,
+          "snch10_r_spikes" : 0,
+          "step_end" : 512,
+          "step_start" : 384,
+          "turn_proxy" : -13,
+          "wall_fraction" : 0,
+          "wall_steps" : 0
+        },
+        "w4" : {
+          "contact_fraction" : 1,
+          "contact_steps" : 128,
+          "dnp73_spikes" : 1,
+          "jo_l_spikes" : 0,
+          "jo_r_spikes" : 0,
+          "left_spikes" : 2,
+          "name" : "w4",
+          "net_yaw" : -0.0026472814,
+          "path_length" : 0.06604223,
+          "right_spikes" : 14,
+          "snch10_l_spikes" : 0,
+          "snch10_r_spikes" : 0,
+          "step_end" : 640,
+          "step_start" : 512,
+          "turn_proxy" : -12,
+          "wall_fraction" : 0,
+          "wall_steps" : 0
+        },
+        "w5" : {
+          "contact_fraction" : 1,
+          "contact_steps" : 128,
+          "dnp73_spikes" : 2,
+          "jo_l_spikes" : 0,
+          "jo_r_spikes" : 0,
+          "left_spikes" : 9,
+          "name" : "w5",
+          "net_yaw" : -0.0029998454,
+          "path_length" : 0.07581998,
+          "right_spikes" : 18,
+          "snch10_l_spikes" : 0,
+          "snch10_r_spikes" : 0,
+          "step_end" : 768,
+          "step_start" : 640,
+          "turn_proxy" : -9,
+          "wall_fraction" : 0,
+          "wall_steps" : 0
+        },
+        "w6" : {
+          "contact_fraction" : 1,
+          "contact_steps" : 128,
+          "dnp73_spikes" : 1,
+          "jo_l_spikes" : 0,
+          "jo_r_spikes" : 0,
+          "left_spikes" : 7,
+          "name" : "w6",
+          "net_yaw" : -0.003466676,
+          "path_length" : 0.08637124,
+          "right_spikes" : 15,
+          "snch10_l_spikes" : 0,
+          "snch10_r_spikes" : 0,
+          "step_end" : 896,
+          "step_start" : 768,
+          "turn_proxy" : -8,
+          "wall_fraction" : 0,
+          "wall_steps" : 0
+        },
+        "w7" : {
+          "contact_fraction" : 1,
+          "contact_steps" : 128,
+          "dnp73_spikes" : 2,
+          "jo_l_spikes" : 0,
+          "jo_r_spikes" : 0,
+          "left_spikes" : 3,
+          "name" : "w7",
+          "net_yaw" : -0.0040541077,
+          "path_length" : 0.09173161,
+          "right_spikes" : 16,
+          "snch10_l_spikes" : 0,
+          "snch10_r_spikes" : 0,
+          "step_end" : 1024,
+          "step_start" : 896,
+          "turn_proxy" : -13,
+          "wall_fraction" : 0,
+          "wall_steps" : 0
+        }
+      }
+    },
+    "wall_cut" : {
+      "dnp73_spikes" : 11,
+      "end_position" : {
+        "x" : -0.00036137932,
+        "y" : 0.98845345
+      },
+      "end_wall_touch" : true,
+      "graph" : "cut",
+      "initial_position" : {
+        "x" : 0,
+        "y" : 0.5
+      },
+      "initial_yaw" : 1.5707963,
+      "jo_l_spikes" : 0,
+      "jo_r_spikes" : 45,
+      "left_spikes" : 223,
+      "m10_spike_total" : 501,
+      "name" : "wall_cut",
+      "net_yaw" : -0.0005810261,
+      "path_length" : 0.51171005,
+      "right_spikes" : 233,
+      "snch10_l_spikes" : 0,
+      "snch10_r_spikes" : 40,
+      "steps" : 1024,
+      "turn_proxy_total" : -10,
+      "window_steps" : 128,
+      "windows" : {
+        "w0" : {
+          "contact_fraction" : 0.9921875,
+          "contact_steps" : 127,
+          "dnp73_spikes" : 2,
+          "jo_l_spikes" : 0,
+          "jo_r_spikes" : 6,
+          "left_spikes" : 23,
+          "name" : "w0",
+          "net_yaw" : 0.00031781197,
+          "path_length" : 0.022460043,
+          "right_spikes" : 16,
+          "snch10_l_spikes" : 0,
+          "snch10_r_spikes" : 4,
+          "step_end" : 128,
+          "step_start" : 0,
+          "turn_proxy" : 7,
+          "wall_fraction" : 0,
+          "wall_steps" : 0
+        },
+        "w1" : {
+          "contact_fraction" : 1,
+          "contact_steps" : 128,
+          "dnp73_spikes" : 1,
+          "jo_l_spikes" : 0,
+          "jo_r_spikes" : 5,
+          "left_spikes" : 26,
+          "name" : "w1",
+          "net_yaw" : 0.00030863285,
+          "path_length" : 0.070813954,
+          "right_spikes" : 30,
+          "snch10_l_spikes" : 0,
+          "snch10_r_spikes" : 5,
+          "step_end" : 256,
+          "step_start" : 128,
+          "turn_proxy" : -4,
+          "wall_fraction" : 0,
+          "wall_steps" : 0
+        },
+        "w2" : {
+          "contact_fraction" : 1,
+          "contact_steps" : 128,
+          "dnp73_spikes" : 1,
+          "jo_l_spikes" : 0,
+          "jo_r_spikes" : 6,
+          "left_spikes" : 25,
+          "name" : "w2",
+          "net_yaw" : -0.00013172626,
+          "path_length" : 0.11853797,
+          "right_spikes" : 32,
+          "snch10_l_spikes" : 0,
+          "snch10_r_spikes" : 5,
+          "step_end" : 384,
+          "step_start" : 256,
+          "turn_proxy" : -7,
+          "wall_fraction" : 0,
+          "wall_steps" : 0
+        },
+        "w3" : {
+          "contact_fraction" : 1,
+          "contact_steps" : 128,
+          "dnp73_spikes" : 1,
+          "jo_l_spikes" : 0,
+          "jo_r_spikes" : 6,
+          "left_spikes" : 38,
+          "name" : "w3",
+          "net_yaw" : -9.250641e-05,
+          "path_length" : 0.16521002,
+          "right_spikes" : 30,
+          "snch10_l_spikes" : 0,
+          "snch10_r_spikes" : 6,
+          "step_end" : 512,
+          "step_start" : 384,
+          "turn_proxy" : 8,
+          "wall_fraction" : 0,
+          "wall_steps" : 0
+        },
+        "w4" : {
+          "contact_fraction" : 1,
+          "contact_steps" : 128,
+          "dnp73_spikes" : 1,
+          "jo_l_spikes" : 0,
+          "jo_r_spikes" : 5,
+          "left_spikes" : 29,
+          "name" : "w4",
+          "net_yaw" : 0.00015175343,
+          "path_length" : 0.10505726,
+          "right_spikes" : 33,
+          "snch10_l_spikes" : 0,
+          "snch10_r_spikes" : 5,
+          "step_end" : 640,
+          "step_start" : 512,
+          "turn_proxy" : -4,
+          "wall_fraction" : 0.03125,
+          "wall_steps" : 4
+        },
+        "w5" : {
+          "contact_fraction" : 1,
+          "contact_steps" : 128,
+          "dnp73_spikes" : 0,
+          "jo_l_spikes" : 0,
+          "jo_r_spikes" : 6,
+          "left_spikes" : 28,
+          "name" : "w5",
+          "net_yaw" : -9.4890594e-05,
+          "path_length" : 0.012719558,
+          "right_spikes" : 32,
+          "snch10_l_spikes" : 0,
+          "snch10_r_spikes" : 5,
+          "step_end" : 768,
+          "step_start" : 640,
+          "turn_proxy" : -4,
+          "wall_fraction" : 0.3203125,
+          "wall_steps" : 41
+        },
+        "w6" : {
+          "contact_fraction" : 1,
+          "contact_steps" : 128,
+          "dnp73_spikes" : 1,
+          "jo_l_spikes" : 0,
+          "jo_r_spikes" : 6,
+          "left_spikes" : 25,
+          "name" : "w6",
+          "net_yaw" : -0.0004506111,
+          "path_length" : 0.0110132275,
+          "right_spikes" : 29,
+          "snch10_l_spikes" : 0,
+          "snch10_r_spikes" : 5,
+          "step_end" : 896,
+          "step_start" : 768,
+          "turn_proxy" : -4,
+          "wall_fraction" : 1,
+          "wall_steps" : 128
+        },
+        "w7" : {
+          "contact_fraction" : 1,
+          "contact_steps" : 128,
+          "dnp73_spikes" : 4,
+          "jo_l_spikes" : 0,
+          "jo_r_spikes" : 5,
+          "left_spikes" : 29,
+          "name" : "w7",
+          "net_yaw" : -0.00058948994,
+          "path_length" : 0.0058983127,
+          "right_spikes" : 31,
+          "snch10_l_spikes" : 0,
+          "snch10_r_spikes" : 5,
+          "step_end" : 1024,
+          "step_start" : 896,
+          "turn_proxy" : -2,
+          "wall_fraction" : 1,
+          "wall_steps" : 128
+        }
+      }
+    },
+    "wall_intact" : {
+      "dnp73_spikes" : 14,
+      "end_position" : {
+        "x" : 0.0009810867,
+        "y" : 0.98613805
+      },
+      "end_wall_touch" : true,
+      "graph" : "intact",
+      "initial_position" : {
+        "x" : 0,
+        "y" : 0.5
+      },
+      "initial_yaw" : 1.5707963,
+      "jo_l_spikes" : 0,
+      "jo_r_spikes" : 0,
+      "left_spikes" : 197,
+      "m10_spike_total" : 627,
+      "name" : "wall_intact",
+      "net_yaw" : -0.009088039,
+      "path_length" : 0.5112324,
+      "right_spikes" : 265,
+      "snch10_l_spikes" : 0,
+      "snch10_r_spikes" : 0,
+      "steps" : 1024,
+      "turn_proxy_total" : -68,
+      "window_steps" : 128,
+      "windows" : {
+        "w0" : {
+          "contact_fraction" : 0.9921875,
+          "contact_steps" : 127,
+          "dnp73_spikes" : 2,
+          "jo_l_spikes" : 0,
+          "jo_r_spikes" : 0,
+          "left_spikes" : 24,
+          "name" : "w0",
+          "net_yaw" : 7.760525e-05,
+          "path_length" : 0.027623713,
+          "right_spikes" : 26,
+          "snch10_l_spikes" : 0,
+          "snch10_r_spikes" : 0,
+          "step_end" : 128,
+          "step_start" : 0,
+          "turn_proxy" : -2,
+          "wall_fraction" : 0,
+          "wall_steps" : 0
+        },
+        "w1" : {
+          "contact_fraction" : 1,
+          "contact_steps" : 128,
+          "dnp73_spikes" : 3,
+          "jo_l_spikes" : 0,
+          "jo_r_spikes" : 0,
+          "left_spikes" : 31,
+          "name" : "w1",
+          "net_yaw" : -0.00041294098,
+          "path_length" : 0.08594847,
+          "right_spikes" : 34,
+          "snch10_l_spikes" : 0,
+          "snch10_r_spikes" : 0,
+          "step_end" : 256,
+          "step_start" : 128,
+          "turn_proxy" : -3,
+          "wall_fraction" : 0,
+          "wall_steps" : 0
+        },
+        "w2" : {
+          "contact_fraction" : 1,
+          "contact_steps" : 128,
+          "dnp73_spikes" : 3,
+          "jo_l_spikes" : 0,
+          "jo_r_spikes" : 0,
+          "left_spikes" : 35,
+          "name" : "w2",
+          "net_yaw" : -0.00029611588,
+          "path_length" : 0.14747083,
+          "right_spikes" : 37,
+          "snch10_l_spikes" : 0,
+          "snch10_r_spikes" : 0,
+          "step_end" : 384,
+          "step_start" : 256,
+          "turn_proxy" : -2,
+          "wall_fraction" : 0,
+          "wall_steps" : 0
+        },
+        "w3" : {
+          "contact_fraction" : 1,
+          "contact_steps" : 128,
+          "dnp73_spikes" : 1,
+          "jo_l_spikes" : 0,
+          "jo_r_spikes" : 0,
+          "left_spikes" : 29,
+          "name" : "w3",
+          "net_yaw" : -0.0005624294,
+          "path_length" : 0.19035919,
+          "right_spikes" : 35,
+          "snch10_l_spikes" : 0,
+          "snch10_r_spikes" : 0,
+          "step_end" : 512,
+          "step_start" : 384,
+          "turn_proxy" : -6,
+          "wall_fraction" : 0,
+          "wall_steps" : 0
+        },
+        "w4" : {
+          "contact_fraction" : 1,
+          "contact_steps" : 128,
+          "dnp73_spikes" : 4,
+          "jo_l_spikes" : 0,
+          "jo_r_spikes" : 0,
+          "left_spikes" : 30,
+          "name" : "w4",
+          "net_yaw" : -0.00072968006,
+          "path_length" : 0.036664434,
+          "right_spikes" : 32,
+          "snch10_l_spikes" : 0,
+          "snch10_r_spikes" : 0,
+          "step_end" : 640,
+          "step_start" : 512,
+          "turn_proxy" : -2,
+          "wall_fraction" : 0.03125,
+          "wall_steps" : 4
+        },
+        "w5" : {
+          "contact_fraction" : 1,
+          "contact_steps" : 128,
+          "dnp73_spikes" : 0,
+          "jo_l_spikes" : 0,
+          "jo_r_spikes" : 0,
+          "left_spikes" : 18,
+          "name" : "w5",
+          "net_yaw" : -0.0013554096,
+          "path_length" : 0.013207495,
+          "right_spikes" : 35,
+          "snch10_l_spikes" : 0,
+          "snch10_r_spikes" : 0,
+          "step_end" : 768,
+          "step_start" : 640,
+          "turn_proxy" : -17,
+          "wall_fraction" : 0.7734375,
+          "wall_steps" : 99
+        },
+        "w6" : {
+          "contact_fraction" : 1,
+          "contact_steps" : 128,
+          "dnp73_spikes" : 0,
+          "jo_l_spikes" : 0,
+          "jo_r_spikes" : 0,
+          "left_spikes" : 14,
+          "name" : "w6",
+          "net_yaw" : -0.0023450851,
+          "path_length" : 0.007211033,
+          "right_spikes" : 33,
+          "snch10_l_spikes" : 0,
+          "snch10_r_spikes" : 0,
+          "step_end" : 896,
+          "step_start" : 768,
+          "turn_proxy" : -19,
+          "wall_fraction" : 1,
+          "wall_steps" : 128
+        },
+        "w7" : {
+          "contact_fraction" : 1,
+          "contact_steps" : 128,
+          "dnp73_spikes" : 1,
+          "jo_l_spikes" : 0,
+          "jo_r_spikes" : 0,
+          "left_spikes" : 16,
+          "name" : "w7",
+          "net_yaw" : -0.0034639835,
+          "path_length" : 0.002746987,
+          "right_spikes" : 33,
+          "snch10_l_spikes" : 0,
+          "snch10_r_spikes" : 0,
+          "step_end" : 1024,
+          "step_start" : 896,
+          "turn_proxy" : -17,
+          "wall_fraction" : 1,
+          "wall_steps" : 128
+        }
+      }
+    }
+  },
+  "runtime_manifest_checksum" : "992315e7dccd38fb276f588f1ab23168d063fab62f71a3b760db04457cf55413",
+  "schema" : "digital-fly.m102.activity.v1",
+  "snch10_r_cut_contact" : 10,
+  "snch10_r_intact_contact" : 0,
+  "snch10_right_index" : 155798,
+  "steps" : 1024,
+  "tracks_world_flow" : false,
+  "unstick_seen" : false,
+  "wall_margin" : 0.5,
+  "wall_reached" : true,
+  "window_steps" : 128,
+  "yaws_while_pinned" : true
+}

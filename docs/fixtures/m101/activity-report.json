@@ -1,0 +1,352 @@
+{
+  "audit_note" : "M101 proprio afferent audit (M44 pattern) on M87 wall run + free control. steps=1024 wall_reached=true JO_L:in=39 exc=9\/inh=30 contact_exc=0 contact_inh=712 dom=true JO_R:in=30 exc=7\/inh=23 contact_exc=47 contact_inh=446 dom=true SNch10_L:in=23 exc=14\/inh=9 contact_exc=0 contact_inh=259 dom=true SNch10_R:in=33 exc=26\/inh=7 contact_exc=25 contact_inh=198 dom=true gatekeepers=2\/4 explains=false",
+  "cells" : {
+    "JO_L" : {
+      "exc_contact_events" : 0,
+      "exc_count" : 9,
+      "exc_free_events" : 0,
+      "exc_persists_contact" : false,
+      "in_degree" : 39,
+      "index" : 21508,
+      "inh_contact_events" : 712,
+      "inh_count" : 30,
+      "inh_dominates_contact" : true,
+      "inh_free_events" : 3102,
+      "label" : "JO_L",
+      "top_inhibitors" : [
+        {
+          "contact_spikes" : 81,
+          "free_spikes" : 369,
+          "index" : 9127,
+          "type" : "AMMC026"
+        },
+        {
+          "contact_spikes" : 79,
+          "free_spikes" : 361,
+          "index" : 13389,
+          "type" : "AMMC026"
+        },
+        {
+          "contact_spikes" : 72,
+          "free_spikes" : 287,
+          "index" : 3441,
+          "type" : "AMMC026"
+        },
+        {
+          "contact_spikes" : 67,
+          "free_spikes" : 270,
+          "index" : 13323,
+          "type" : "AMMC026"
+        },
+        {
+          "contact_spikes" : 59,
+          "free_spikes" : 273,
+          "index" : 13182,
+          "type" : "AMMC026"
+        },
+        {
+          "contact_spikes" : 42,
+          "free_spikes" : 141,
+          "index" : 164042,
+          "type" : "AMMC021"
+        },
+        {
+          "contact_spikes" : 37,
+          "free_spikes" : 135,
+          "index" : 9147,
+          "type" : "CB1942"
+        },
+        {
+          "contact_spikes" : 37,
+          "free_spikes" : 198,
+          "index" : 136812,
+          "type" : "SAD030"
+        },
+        {
+          "contact_spikes" : 31,
+          "free_spikes" : 134,
+          "index" : 126462,
+          "type" : "CB1942"
+        },
+        {
+          "contact_spikes" : 29,
+          "free_spikes" : 121,
+          "index" : 9875,
+          "type" : "AMMC021"
+        }
+      ]
+    },
+    "JO_R" : {
+      "exc_contact_events" : 47,
+      "exc_count" : 7,
+      "exc_free_events" : 235,
+      "exc_persists_contact" : true,
+      "in_degree" : 30,
+      "index" : 94083,
+      "inh_contact_events" : 446,
+      "inh_count" : 23,
+      "inh_dominates_contact" : true,
+      "inh_free_events" : 2299,
+      "label" : "JO_R",
+      "top_inhibitors" : [
+        {
+          "contact_spikes" : 75,
+          "free_spikes" : 329,
+          "index" : 135521,
+          "type" : "AMMC026"
+        },
+        {
+          "contact_spikes" : 66,
+          "free_spikes" : 296,
+          "index" : 10194,
+          "type" : "AMMC026"
+        },
+        {
+          "contact_spikes" : 52,
+          "free_spikes" : 270,
+          "index" : 127559,
+          "type" : "AMMC027"
+        },
+        {
+          "contact_spikes" : 50,
+          "free_spikes" : 311,
+          "index" : 11068,
+          "type" : "AMMC026"
+        },
+        {
+          "contact_spikes" : 37,
+          "free_spikes" : 173,
+          "index" : 134251,
+          "type" : "AMMC027"
+        },
+        {
+          "contact_spikes" : 35,
+          "free_spikes" : 184,
+          "index" : 128637,
+          "type" : "WED204"
+        },
+        {
+          "contact_spikes" : 31,
+          "free_spikes" : 189,
+          "index" : 135225,
+          "type" : "AMMC026"
+        },
+        {
+          "contact_spikes" : 16,
+          "free_spikes" : 80,
+          "index" : 63503,
+          "type" : "CB2228"
+        },
+        {
+          "contact_spikes" : 15,
+          "free_spikes" : 133,
+          "index" : 14163,
+          "type" : "AMMC026"
+        },
+        {
+          "contact_spikes" : 13,
+          "free_spikes" : 89,
+          "index" : 132020,
+          "type" : "WED204"
+        }
+      ]
+    },
+    "SNch10_L" : {
+      "exc_contact_events" : 0,
+      "exc_count" : 14,
+      "exc_free_events" : 0,
+      "exc_persists_contact" : false,
+      "in_degree" : 23,
+      "index" : 153617,
+      "inh_contact_events" : 259,
+      "inh_count" : 9,
+      "inh_dominates_contact" : true,
+      "inh_free_events" : 1136,
+      "label" : "SNch10_L",
+      "top_inhibitors" : [
+        {
+          "contact_spikes" : 85,
+          "free_spikes" : 337,
+          "index" : 1821,
+          "type" : "DNge142"
+        },
+        {
+          "contact_spikes" : 58,
+          "free_spikes" : 246,
+          "index" : 127587,
+          "type" : "AN05B027"
+        },
+        {
+          "contact_spikes" : 40,
+          "free_spikes" : 178,
+          "index" : 145944,
+          "type" : "IN05B005"
+        },
+        {
+          "contact_spikes" : 36,
+          "free_spikes" : 195,
+          "index" : 144509,
+          "type" : "IN05B005"
+        },
+        {
+          "contact_spikes" : 30,
+          "free_spikes" : 125,
+          "index" : 14711,
+          "type" : "AN05B005"
+        },
+        {
+          "contact_spikes" : 6,
+          "free_spikes" : 38,
+          "index" : 146992,
+          "type" : "IN13B022"
+        },
+        {
+          "contact_spikes" : 3,
+          "free_spikes" : 11,
+          "index" : 15655,
+          "type" : "AN05B021"
+        },
+        {
+          "contact_spikes" : 1,
+          "free_spikes" : 4,
+          "index" : 147283,
+          "type" : "IN13B027"
+        }
+      ]
+    },
+    "SNch10_R" : {
+      "exc_contact_events" : 25,
+      "exc_count" : 26,
+      "exc_free_events" : 130,
+      "exc_persists_contact" : true,
+      "in_degree" : 33,
+      "index" : 155798,
+      "inh_contact_events" : 198,
+      "inh_count" : 7,
+      "inh_dominates_contact" : true,
+      "inh_free_events" : 881,
+      "label" : "SNch10_R",
+      "top_inhibitors" : [
+        {
+          "contact_spikes" : 72,
+          "free_spikes" : 299,
+          "index" : 886,
+          "type" : "DNg98"
+        },
+        {
+          "contact_spikes" : 58,
+          "free_spikes" : 246,
+          "index" : 127587,
+          "type" : "AN05B027"
+        },
+        {
+          "contact_spikes" : 49,
+          "free_spikes" : 264,
+          "index" : 126944,
+          "type" : "AN05B017"
+        },
+        {
+          "contact_spikes" : 12,
+          "free_spikes" : 48,
+          "index" : 146523,
+          "type" : "IN13B022"
+        },
+        {
+          "contact_spikes" : 7,
+          "free_spikes" : 21,
+          "index" : 148116,
+          "type" : "IN13B027"
+        }
+      ]
+    }
+  },
+  "expand_m10_still_human" : true,
+  "force_hike_still_human" : true,
+  "gatekeeper_cell_count" : 2,
+  "human_stop_expand_m10" : true,
+  "human_stop_live_disinhibition" : true,
+  "human_stop_live_legs" : true,
+  "human_stop_live_proprio" : true,
+  "human_stop_live_touch" : true,
+  "human_stop_wire_legs" : true,
+  "inh_explains_silence" : false,
+  "lattice_checksum" : "8fec4bfd8927bc0470a8c28855fbd45e158462f802604f587727988c9d05cdfa",
+  "live_anatomy_unchanged" : true,
+  "live_motion_off" : true,
+  "live_motor_force_gain" : 10,
+  "live_plant_unchanged" : true,
+  "live_proprio_unchanged" : true,
+  "live_synaptic_tau_unchanged" : true,
+  "live_touch_unchanged" : true,
+  "note" : "M101 asks who holds the proprio cells down during contact: one incoming_edges scan per cell split by runtime.source_signs, per-step readout of the union afferents on wall + free runs. inh_dominates + exc_persists per cell = inhibition explains that cell's silence. Top inhibitors are disinhibition candidacy (record only). Either direction PASSes as measurement. Live untouched. tracks_world_flow=false. human_stop_live_disinhibition=true — no inhibitory cut into live. Snapshot digital-fly.m86.*.",
+  "probe_motion_enabled" : false,
+  "probe_proprioception_enabled" : true,
+  "probe_world_sampling_enabled" : true,
+  "runs" : {
+    "free_run" : {
+      "contact_steps" : 0,
+      "end_position" : {
+        "x" : 0.4905833,
+        "y" : -0.0026276507
+      },
+      "end_wall_touch" : false,
+      "free_steps" : 1024,
+      "initial_position" : {
+        "x" : 0,
+        "y" : 0
+      },
+      "initial_yaw" : 0,
+      "motor_spike_total" : 637,
+      "name" : "free_run",
+      "net_yaw" : -0.01705648,
+      "path_length" : 0.49059442,
+      "steps" : 1024,
+      "wall_fractions" : [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "wall_run" : {
+      "contact_steps" : 384,
+      "end_position" : {
+        "x" : 0.0009810867,
+        "y" : 0.98613805
+      },
+      "end_wall_touch" : true,
+      "free_steps" : 640,
+      "initial_position" : {
+        "x" : 0,
+        "y" : 0.5
+      },
+      "initial_yaw" : 1.5707963,
+      "motor_spike_total" : 627,
+      "name" : "wall_run",
+      "net_yaw" : -0.009088039,
+      "path_length" : 0.5112324,
+      "steps" : 1024,
+      "wall_fractions" : [
+        0,
+        0,
+        0,
+        0,
+        0.03125,
+        0.765625,
+        1,
+        1
+      ]
+    }
+  },
+  "runtime_manifest_checksum" : "992315e7dccd38fb276f588f1ab23168d063fab62f71a3b760db04457cf55413",
+  "schema" : "digital-fly.m101.activity.v1",
+  "steps" : 1024,
+  "touch_lateralized_probe_only" : true,
+  "tracks_world_flow" : false,
+  "wall_reached" : true,
+  "window_steps" : 128
+}

@@ -1,0 +1,59 @@
+{
+  "manifest_version": "digital-fly.malecns-inputs.v1",
+  "dataset": {
+    "name": "MaleCNS",
+    "version": "v1.0",
+    "release_date": "2026-06-08",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "official_download_page": "https://male-cns.janelia.org/download/",
+    "published_neuron_count": 166691,
+    "release_retained_neuron_count": 166700,
+    "published_count_note": "166691 is the paper headline; release annotations retain 166700 rows with non-empty superclass."
+  },
+  "inputs": [
+    {
+      "id": "body_annotations",
+      "role": "all_neuron_annotations",
+      "runtime": true,
+      "format": "apache-arrow-feather",
+      "url": "https://storage.googleapis.com/flyem-male-cns/v1.0/connectome-data/flat-connectome/body-annotations-male-cns-v1.0-minconf-0.5.feather",
+      "local_path": "data/raw/body-annotations-male-cns-v1.0-minconf-0.5.feather",
+      "bytes": 14483314,
+      "sha256": "2177e246113e4cfbf1e7772ec37c6da1955ff22e8063d0b1f833101f99a9a3b2"
+    },
+    {
+      "id": "sensorimotor_maxflow",
+      "role": "circuit_evidence_only_not_runtime_graph",
+      "runtime": false,
+      "format": "tar-gzip-of-parquet",
+      "url": "https://raw.githubusercontent.com/flyconnectome/2025malecns/67767d2233657983993ff6c2be48e836a935863c/supplemental_data/maxflow_sensorimotor_edges.20260509T1103.parquet.tar.gz",
+      "local_path": "data/raw/maxflow_sensorimotor_edges.20260509T1103.parquet.tar.gz",
+      "bytes": 59550237,
+      "sha256": "397c1c8c5e9141927f27431c5e86c63f627e306836dc4883ca1aeda924aad9b8",
+      "repository": "https://github.com/flyconnectome/2025malecns",
+      "commit": "67767d2233657983993ff6c2be48e836a935863c",
+      "git_blob": "e691aca1bcda4cebfb6c4f91d5fe3b15e4fc3509"
+    },
+    {
+      "id": "connectome_weights",
+      "role": "runtime_directed_connection_weights",
+      "runtime": true,
+      "format": "apache-arrow-feather",
+      "url": "https://storage.googleapis.com/flyem-male-cns/v1.0/connectome-data/flat-connectome/connectome-weights-male-cns-v1.0-minconf-0.5.feather",
+      "local_path": "data/raw/connectome-weights-male-cns-v1.0-minconf-0.5.feather",
+      "bytes": 1051241946,
+      "sha256": "e35da783d1c686b2b58b3b87cd6a403ae43bfcfba8bff28e08ef752c1a56afc1"
+    },
+    {
+      "id": "body_neurotransmitters",
+      "role": "neuron_nt_annotations",
+      "runtime": true,
+      "format": "apache-arrow-feather",
+      "url": "https://storage.googleapis.com/flyem-male-cns/v1.0/connectome-data/flat-connectome/body-neurotransmitters-male-cns-v1.0.feather",
+      "local_path": "data/raw/body-neurotransmitters-male-cns-v1.0.feather",
+      "bytes": 43282834,
+      "sha256": "95c9289220663abeb3409f3ad9e5a7f8a53f8093f5139d15502cd08da8879621"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+name: DigitalFly
+
+options:
+  deploymentTarget:
+    macOS: "14.0"
+
+settings:
+  base:
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    SWIFT_VERSION: "6.0"
+
+targets:
+  DigitalFly:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources/DigitalFlyApp
+        excludes:
+          - Metal/Probe.metal.src
+      - path: Sources/DigitalFlyApp/Metal/Probe.metal.src
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.digitalfly.findings
+        INFOPLIST_FILE: Sources/DigitalFlyApp/Info.plist
+        ENABLE_DEBUG_DYLIB: NO
+        OTHER_LDFLAGS:
+          - $(inherited)
+          - -framework
+          - Metal
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO
+    scheme:
+      testTargets:
+        - DigitalFlyTests
+
+  DigitalFlyTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Tests/DigitalFlyTests
+    dependencies:
+      - target: DigitalFly
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO

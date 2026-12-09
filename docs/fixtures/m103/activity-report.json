@@ -1,0 +1,107 @@
+{
+  "audit_note" : "M103 live DNp73 leg wiring (full live path: M10 + DN1a + DNp73, D1 motion off). steps=512 wall_on path=0.32956392 yaw=-0.00047326088 dnp73=0 L\/R=2\/2 turn=-7 m10=268; wall_dn1a_only path=0.39312595 yaw=-0.0040644407; free_on path=0.1887247; walks=true present=true matters=true snapshot_ok=true checksum_ok=true",
+  "dnp73_left_index" : 410,
+  "dnp73_matters" : true,
+  "dnp73_pair_name" : "DNp73",
+  "dnp73_present_on" : true,
+  "dnp73_right_index" : 327,
+  "dnp73_wired_live" : true,
+  "expand_m10_still_human" : true,
+  "force_hike_still_human" : true,
+  "human_stop_expand_m10" : true,
+  "human_stop_leg_gain" : true,
+  "human_stop_wire_more" : true,
+  "lattice_checksum" : "8fec4bfd8927bc0470a8c28855fbd45e158462f802604f587727988c9d05cdfa",
+  "leg_drive_gain" : 10,
+  "leg_turn_gain" : 0.5,
+  "live_anatomy_unchanged" : true,
+  "live_motion_off" : true,
+  "live_synaptic_tau_unchanged" : true,
+  "note" : "M103 wires the touch-descending DNp73 pair into the live organism beside DN1a, sharing the M86 differential gains (ledger engineering approximation, borrowed units). Readout is non-consuming; M10 stays six cells; snapshot bumped to digital-fly.m103.* (old m86 envelopes fail closed). The channel is quiet in free roam (M94\/M96) — matters=false is an honest wire with a quiet channel, not a failed wiring. tracks_world_flow=false. human_stop_leg_gain=true — no leg gain change without human decision. Snapshot digital-fly.m103.* (old m86 envelopes fail closed).",
+  "restored_parameter_checksum_match" : true,
+  "runs" : {
+    "free_on" : {
+      "dnp73_enabled" : true,
+      "dnp73_left_spikes" : 4,
+      "dnp73_proxy_total" : 3,
+      "dnp73_right_spikes" : 1,
+      "drive_proxy_total" : 99,
+      "end_position" : {
+        "x" : 0.18872412,
+        "y" : -0.00040679288
+      },
+      "end_wall_touch" : true,
+      "left_spikes" : 14,
+      "m10_spike_total" : 244,
+      "mean_speed" : 0.3686029,
+      "name" : "free_on",
+      "net_yaw" : -0.007599327,
+      "path_length" : 0.1887247,
+      "right_spikes" : 85,
+      "start_position" : {
+        "x" : 0,
+        "y" : 0
+      },
+      "steps" : 512,
+      "turn_proxy_total" : -71
+    },
+    "wall_dn1a_only" : {
+      "dnp73_enabled" : false,
+      "dnp73_left_spikes" : 4,
+      "dnp73_proxy_total" : 2,
+      "dnp73_right_spikes" : 2,
+      "drive_proxy_total" : 215,
+      "end_position" : {
+        "x" : 0.0003657583,
+        "y" : 0.89308614
+      },
+      "end_wall_touch" : true,
+      "left_spikes" : 93,
+      "m10_spike_total" : 272,
+      "mean_speed" : 0.7678241,
+      "name" : "wall_dn1a_only",
+      "net_yaw" : -0.0040644407,
+      "path_length" : 0.39312595,
+      "right_spikes" : 122,
+      "start_position" : {
+        "x" : 0,
+        "y" : 0.5
+      },
+      "steps" : 512,
+      "turn_proxy_total" : -29
+    },
+    "wall_on" : {
+      "dnp73_enabled" : true,
+      "dnp73_left_spikes" : 2,
+      "dnp73_proxy_total" : 0,
+      "dnp73_right_spikes" : 2,
+      "drive_proxy_total" : 159,
+      "end_position" : {
+        "x" : 4.9136374e-06,
+        "y" : 0.8295241
+      },
+      "end_wall_touch" : true,
+      "left_spikes" : 76,
+      "m10_spike_total" : 268,
+      "mean_speed" : 0.6436795,
+      "name" : "wall_on",
+      "net_yaw" : -0.00047326088,
+      "path_length" : 0.32956392,
+      "right_spikes" : 83,
+      "start_position" : {
+        "x" : 0,
+        "y" : 0.5
+      },
+      "steps" : 512,
+      "turn_proxy_total" : -7
+    }
+  },
+  "runtime_manifest_checksum" : "992315e7dccd38fb276f588f1ab23168d063fab62f71a3b760db04457cf55413",
+  "schema" : "digital-fly.m103.activity.v1",
+  "snapshot_roundtrip_ok" : true,
+  "steps" : 512,
+  "tracks_world_flow" : false,
+  "turn_margin" : 0.0005,
+  "walk_path_threshold" : 0.001,
+  "walks_on" : true
+}
