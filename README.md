@@ -15,6 +15,8 @@
 
 ---
 
+> **Sister Repository (FlyWire v783 Open-Loop Audit)**: See also [`thinkofuture/digital-fly-flywire-findings`](https://github.com/thinkofuture/digital-fly-flywire-findings), covering 13 controlled experiments (Exp 1-10b, 3,630 Monte Carlo replays) on the 138,639-neuron FlyWire v783 LIF model (microscopic amplification, single-spike fragility, Bayes-optimal predictability bound, plus upstream hemisphere-inversion issue [`eonsystemspbc/fly-brain#13`](https://github.com/eonsystemspbc/fly-brain/issues/13)).
+
 I built this as a solo experiment (with AI coding & analysis assistance) to test a simple question:
 
 > **If I wire the complete MaleCNS v1.0 fruit fly CNS (`166,700` neurons, `25.58M` directed edges) into a closed sensory–neural–body loop on a Mac — with zero behavior state machines, zero scripted paths, and strict lesion tests — will natural locomotion emerge?**

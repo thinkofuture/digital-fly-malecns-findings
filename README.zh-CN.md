@@ -15,6 +15,8 @@
 
 ---
 
+> **姊妹仓库（FlyWire v783 开环决策审计）**：参见 [`thinkofuture/digital-fly-flywire-findings`](https://github.com/thinkofuture/digital-fly-flywire-findings)。在 138,639 神经元的 FlyWire v783 静态 LIF 全脑模型上完成 13 项递进控制实验（Exp 1 到 Exp 10b，3,630 次蒙特卡洛独立重放），测算微观放大、单脉冲翻转脆弱性与全脑状态贝叶斯预测上限，并向 1k+★ 上游仓库提交了左右标反纠偏 [`eonsystemspbc/fly-brain#13`](https://github.com/eonsystemspbc/fly-brain/issues/13)。
+
 这是我个人的独立实验项目（开发与数据分析过程借助了 AI 辅助），最初只想验证一个问题：
 
 > **如果我把完整的 MaleCNS v1.0 果蝇全中枢神经连接组（`166,700` 神经元 / `2,558 万` 有向边）直接接进 Mac 的感觉—神经—物理闭环——不写任何行为状态机、不写脚本轨迹、严格做 lesion 因果检验——它能不能自己长出自然的行走与避障？**
