@@ -7,7 +7,7 @@
 [![Platform](https://img.shields.io/badge/macOS-14%2B%20Apple%20Silicon-black?style=flat-square)](#快速验证)
 [![Connectome](https://img.shields.io/badge/Data-MaleCNS%20v1.0%20(CC%20BY%204.0)-blue?style=flat-square)](THIRD_PARTY_NOTICES.md)
 [![Experiments](https://img.shields.io/badge/实测里程碑-M0%E2%80%93M104-emerald?style=flat-square)](FINDINGS.md)
-[![License](https://img.shields.io/badge/Code-MIT-lightgrey?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/Code-MITNC--1.0-red?style=flat-square)](LICENSE)
 
 [English README](README.md) · [完整避坑手册 (FINDINGS.md)](FINDINGS.md) · [ETL 数据说明](ETL/README.md)
 
@@ -108,6 +108,6 @@ python3 -m venv .venv && .venv/bin/pip install -r ETL/requirements.txt
 
 ## 许可与说明
 
-- **代码许可**：MIT License（[LICENSE](LICENSE)）
+- **代码许可**：MIT + NO CLAUDE License（MITNC-1.0）（[LICENSE](LICENSE)）
 - **连接组数据** *（需自行下载，不随仓库分发）*：MaleCNS v1.0，CC BY 4.0（[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)）
 - **创作说明**：本项目为个人独立探索作品，实验脚本编写与文档整理过程中借助了 AI 辅助。

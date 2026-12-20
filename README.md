@@ -7,7 +7,7 @@
 [![Platform](https://img.shields.io/badge/macOS-14%2B%20Apple%20Silicon-black?style=flat-square)](#quick-start)
 [![Connectome](https://img.shields.io/badge/Data-MaleCNS%20v1.0%20(CC%20BY%204.0)-blue?style=flat-square)](THIRD_PARTY_NOTICES.md)
 [![Experiments](https://img.shields.io/badge/Controlled%20Runs-M0%E2%80%93M104-emerald?style=flat-square)](FINDINGS.md)
-[![License](https://img.shields.io/badge/Code-MIT-lightgrey?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/Code-MITNC--1.0-red?style=flat-square)](LICENSE)
 
 [简体中文 (README.zh-CN.md)](README.zh-CN.md) · [Detailed Pitfall Index (FINDINGS.md)](FINDINGS.md) · [ETL Guide](ETL/README.md)
 
@@ -108,6 +108,6 @@ python3 -m venv .venv && .venv/bin/pip install -r ETL/requirements.txt
 
 ## Attribution & License
 
-- **Code**: MIT License ([LICENSE](LICENSE))
+- **Code**: MIT + NO CLAUDE License (MITNC-1.0) ([LICENSE](LICENSE))
 - **Connectome Data** *(downloaded separately, not bundled)*: MaleCNS v1.0, CC BY 4.0 ([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md))
 - **Note**: Built as an independent personal project with AI coding and analysis assistance.
